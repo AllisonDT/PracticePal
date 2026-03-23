@@ -1,0 +1,395 @@
+4/28
+Home
+- Need to implement a calendar
+- Calendar will have a black dot for a note and a red dot for recording on that date (for example)
+
+Metronome
+- Add additional sounds to sound library in the future
+- Could add a "beats per measure" menu and then have an emphasized downbeat??
+- Add ability to type in tempo
+- Add quick way to increment or decrement tempo (press and hold on +/-)
+
+Recording
+- Able to change recording name but then renamed recording won't play
+    -> Should be fixed (changed play button to use recording.fileURL instead of audioURL)
+- Add swiggle animation thing to sound input when press record??
+
+4/29
+Metronome
+- Added press and hold on +/- buttons to quickly increment/decrement tempo
+- Added different sound for first beat of measure - however does not work yet with subdivisions
+
+5/8
+Metronome
+- Made tempo no longer decimal when tapping tempo
+
+5/11
+Metronome
+- Fixed subdivision so that timer is not reset when user stops and starts the metronome
+- Tentatively fixed subdivision beat sound (still need to make proper sound library)
+
+5/12
+Home/Notes
+- Fixed "+" adding notes view -> when user presses "save", now the note saves and the sheet slides back down at the same time!!!
+- Fixed list of notes view so that only the first line displays followed by ... (this way if note is super long the entire note won't be displayed)
+
+5/13
+Metronome
+- Working beat number animation
+
+Home/Notes
+- Now you can select a date when creating a note (right now time is defaulting to the current time of day regardless of date, can be changed easily if we want to be able to pick a time)
+- Now you can change the date of a note you already created
+
+5/14
+Metronome
+- Increased number of beats per measure up to 16
+- Added the animated numbers up to 16
+
+5/15
+Metronome
+- Added different groupings for 5, 7, 9
+
+5/17
+Metronome
+- Added ability to switch to different metronome animations
+- Custom ToolBarItem and custom Toolbar
+
+5/21
+Metronome
+- Worked on flashing animation
+- Fixed rounding for tapping a tempo (no more displaying decimals)
+- Type in tempo working I think
+
+Recorder
+- Fixed recording saving bug
+- Added slide up for when pressing record
+ 
+5/24
+Metronome
+- Made little squares for switching between animation views
+- Fixed 1 beaat flashy overlay
+
+5/26
+Metronome
+- Added the circle for beats when beats per measure > 12
+- Made default tempo 120bpm
+- Made default beats per measure 4
+
+5/29
+Metronome
+- Removed offbeat flashes (much cleaner especially when tempo is very fast)
+- Added swipe gesture between views
+
+5/30
+Metronome
+- Almost done with beat displays (just need to finish 11)
+
+5/31
+Metronome
+- Made new view for the beat displays to improve code organization
+- Finished beat displays for 11
+
+6/1
+Tuner
+- Worked on tuner UI
+
+**Pushed code to GitLab for backup**
+
+6/4
+Metronome
+- Working swipe animation between metronome views
+
+6/7
+Recorder
+- Added timer to recording when press record
+
+6/13
+Metronome
+- Added different sounds for all groupings for all number of beats
+
+6/17
+Calendar
+- Built Calendar - still need to do backend programming for funtionality to tie each date button with the dates on the notes and recordings
+
+6/18
+Calendar
+- Made today's date on calendar a different color
+- Made selected date have a circle outline
+
+6/20
+Calendar
+- Able to click on date and display notes on that date
+- Starts on today's date
+- Altered note detail view date picker - made it cleaner!!
+
+6/21
+Calendar
+- Fixed bug where the searching through any notes would only search through selected date's notes FINALLY
+
+6/22
+Calendar
+- Added left and right arrows for switching months (in addition to swiping)
+- Fixed calendar Month title spacing
+
+6/25
+Calendar
+- Added cancel button to add note
+- Detail note view
+
+6/26
+Metronome
+- Fixed font size of eleven groupings so they all fit on one line
+
+6/27
+Metronome
+- Fixed beats 2, 3, 4 bug
+
+6/29
+Calendar
+- Fixed transition between calendar and note detail - wrapped list in zstack and covered the entire screen using .edgesIgnoringSafeArea(.all)
+
+7/2
+Metronome
+- Added music note unicode symbols for quarter, eigth, triplet, sixteenth subdivisions
+
+Calendar
+- Added dots for recording, note, or both on calendar
+- *need to fix recording dot so it goes away when you delete a recording*
+- Fixed dates on recording to display on calendar view
+
+7/3
+Recorder
+- Redid RecordingRow view to make it cleaner, removed geometry reader and used a minimum height instead
+- Added more detailed comments to all Recorder files for easier debugging
+
+Calendar
+- Added ability to search by date for a recordxing from the calendar
+
+7/4
+Tuner
+- Fixed the bug with tuner not working with metronome output
+
+7/5
+Calendar
+- Added button to hide or show calendar
+- I fixed that issue where the recordings weren't showing up on the calendarm until relaunching the app so absolute slay
+
+7/9
+Calendar
+- Added navigation link so you can click on a recording and go to a list of the recordings
+- Removed useless edit button
+
+Metronome
+- Initialized starting tempo to 120
+
+7/12 - 7/16
+Fixed bugs from list
+
+7/16
+General
+- App Name - PracticePal
+
+7/17
+General
+- I think I finally fixed that problem with the output going through the phone speaker instead of the main speaker
+
+**********************************************************************************************************************************************************
+To Do:
+- Sound library
+- Fix the flash for one beat on metronome
+- Fix the output sound too quiet bug
+
+Extras:
+- Analog metronome view
+
+**********************************************************************************************************************************************************
+
+iPhone Deployment Test 1
+Metronome
+- Can't click on subdivisions **fixed**
+
+Calendar
+- Day of week abbreviations don't fit **fixed**
+
+Tuner *****IMPORTANT*****
+- Weird issue with tuner not working if metronome is working ***fixed*** had to change the .playAndRecord thing on the two different audio engines!!!
+
+iPhone Deployment Test 2
+Calendar
+- Make ability to make notes cover calendar if want?? maybe arrows to shrink or expand it **fixed**
+
+Recorder
+- Too much white, maybe change background color
+
+Tuner
+- UI Needs some work
+
+iPhone Deployment Test 3
+Recorder
+- Can't hear recording sound until after do metronome?? **maybe fixed**
+
+iPhone Deployment Test 4
+Recorder
+- For some reason I can't play recordings **fixed**
+Ok now that's fixed but unfortunately the volume is really not that loud even on max volume interesting
+The reasoning is the Audio Engines but need to research further....
+- Also just realized that I have delete to delete a recording and a trash can to delete a note **fixed**
+
+Metronome
+- On 12 beats 3+3+3+3 grouping, the last grouping does not start with the different sound **fixed**
+
+iPhone Deployment Test 5
+Calendar
+- When I click enter on the keyboard to make the note "longer" the page does not scroll down with me so I can't see what I am typing
+- I think some of the previous month greyed out preview dates aren't working correctly
+
+
+
+Notes
+Calendar
+- Swipe up or down to hide calendar **I dont think this will work out**
+- Remove lines on note detail page **FIXED**
+- Make delete not able to completely swipe away **FIXED**
+- See if you can export the notes as a text file **FIXED**
+- Maybe make carrot to go to note detail view a pencil or something
+- Get rid of recorder navigation view **FIXED**
+- For exporting note, make title of note the date **FIXED**
+
+Tuner
+- Make tuner refresh less often so easier to read **I think that it is actually going at a pretty standard rate**
+- Think about buttons for what is clickable **REMOVED**
+- Maybe different color for sharp or flat **FIXED**
+- Colorblind mode - blue and yellow for flat vs sharp **FIXED**
+- Get rid of red **FIXED**
+- Add refresh to that metronome tempo update at the top - maybe also make the button turn the metronome off and on and refresh the tempo **REMOVED**
+
+Metronome
+- Make max tempo 208 **FIXED**
+- Make sure sounds work with 16th notes at fast tempo
+- Figure out icons for sixteenth note and triplet
+
+General
+- Find the setting so that you can't move the phone sideways **FIXED**
+- Audio is going through the phone not the speaker **FIXED**
+- Sound Library
+
+Recording
+- Investigate why took two tries to rename a recording **FIXED**
+- Make ... instead of 2 lines for recording name **FIXED**
+- Why recording name only lets you make it so long **worked for me????**
+- Move play button all the way to left - play filename share **Changed to share on left and play on right that is just better**
+- Make delete not able to completely swipe away **FIXED**
+- Fix the delete off calendar problem **FIXED**
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+7/24
+Tuner
+- Grey button background for the clickable dropdown **FIXED**
+- Tuning drone
+
+Metronome
+- Look into the metronome sometimes doing a double click
+- Don't allow letter **Temporarily gettting rid of typing**
+- Freaking out **FIXED**
+- Fixed buttons changing except when type in tempo **FIXED**
+- Make tap tempo button disabled while tempo is playing **FIXED**
+- Fixed so you cant tap tempo above 208 **FIXED**
+
+Calendar
+- blue and yellow makes green for reacording and note **FIXED**
+- square.and.pencil **FIXED**
+- make note auto save **FIXED**
+- make done button instead of save button **FIXED**
+- add export share button **FIXED**
+
+Recording
+- Center playbutton up and down **FIXED**
+- Fill in black playbutton **FIXED**
+
+
+can shorten even more by zooming in garage band
+move date to center **FIXED**
+
+
+move export button up **FIXED**
+move date to align with title **FIXED**
+
+
+August Updates
+- Metronome Sounds
+- Tuner Copyright information
+
+
+8/9/2023
+Metronome
+- Does not always start on beat 1. **maybe fixed**
+- Bigger contrast between first beat and grouping beat
+- Tuning drone
+
+
+8/22
+- Tuning drone almost complete
+- just need to add the sounds I think
+
+
+8/23 Meeting notes
+- Symbol for tuning drone **DONE**
+- big speaker symbol?? **DONE**
+- tuning drone UI **DONE**
+- make visual
+- add loop to drone sounds **DONE**
+- fade in fade out for drone sound
+- iPad???
+
+- dark mode write note symbol needs to be adjusted for dark mode **DONE**
+- also export button **DONE**
+
+- what in general did you like about the app?
+- what would you change?
+- how did the sound effects for drone/metronome sound, would you want something different?
+- what version of iOS are you running and what model is your iPhone?
+
+
+- metronome sounds
+- sounds that aren't first sound could be quieter
+
+
+
+User Feedback
+- Click on month for month dropdown selector to change month quicker
+- Make the drone sounds less sharp
+- Two notes at once on tuner
+
+- weird volume issue on tuning drone
+- make the volume of the drone sound fade in **DONE**
+- lighter sounds for the subdivisions (waaaay less volume)
+- higher snare drum sound
+- slow down the increase tempo
+
+- sometimes the buttons stop working while using them.
+
+
+- title at the top of each screen **DONE**
+
+- make the drone sounds list look like metronome, space them out **DONE**
+
+
+- In my writing, make a section about how my app is different from existing apps
+- Compare and contrast
+
+- Make it a "pitch" for the presentation
+
+
+
+9/7
+- released update with metronome offbeat sound quieter and new tuning drone UI
+- now working on:
+    - fixed "The symbol used for notes (to the right of each listed note) has a background in dark mode that looks weird on the home screen". it was the overlay background color - had to do individually for dark vs light mode
+    - For the tuner, the erratic movement of the line makes it less functional for me. Could we have this check the incoming pitch level at a slower rate. That might smooth things out.
+    - The real function test of the metronome is 5 beats with a sixteenth-note subdivision at 208 bpm. Currently, that doesn't work. I think the audio files are still loo long. That said, the SOUND of the block is REALLY good at this point. I think if you shorten the audio file length, it may fix the problem.
+
+
+issue with the volume button going up and down crazy
+smaller phone screen size not working great
